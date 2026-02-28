@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "skills": {
+    "flutter-expert": {
+      "source": "xfstudio/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/xfstudio/skills.git",
+      "skillFolderHash": "",
+      "installedAt": "2026-02-28T08:10:06.475Z",
+      "updatedAt": "2026-02-28T08:10:06.475Z"
+    },
+    "elixir-antipatterns": {
+      "source": "gentleman-programming/gentleman-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/gentleman-programming/gentleman-skills.git",
+      "skillFolderHash": "",
+      "installedAt": "2026-02-28T08:11:33.226Z",
+      "updatedAt": "2026-02-28T08:11:33.226Z"
+    },
+    "phoenix-patterns": {
+      "source": "thebushidocollective/han",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/thebushidocollective/han.git",
+      "skillFolderHash": "",
+      "installedAt": "2026-02-28T08:12:26.660Z",
+      "updatedAt": "2026-02-28T08:12:26.660Z"
+    },
+    "elixir-essentials": {
+      "source": "j-morgan6/elixir-phoenix-guide",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/j-morgan6/elixir-phoenix-guide.git",
+      "skillFolderHash": "",
+      "installedAt": "2026-02-28T12:59:30.457Z",
+      "updatedAt": "2026-02-28T12:59:30.457Z"
+    }
+  },
+  "dismissed": {}
+}
